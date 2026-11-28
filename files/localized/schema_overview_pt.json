@@ -159,7 +159,8 @@
 				"origin": 29,
 				"name": "Untradable Free Contract Reward"
 			}
-		],
+		]
+		,
 		"attributes": [
 			{
 				"name": "damage penalty",
@@ -8061,7 +8062,8 @@
 				"hidden": true,
 				"stored_as_integer": true
 			}
-		],
+		]
+		,
 		"item_sets": [
 			{
 				"item_set": "ai_pack",
@@ -8070,7 +8072,8 @@
 					"The Alien Cranium",
 					"The Biomech Backpack",
 					"The Xeno Suit"
-				],
+				]
+				,
 				"attributes": [
 					{
 						"name": "SET BONUS: alien isolation xeno bonus pos",
@@ -8083,6 +8086,7 @@
 						"value": 1
 					}
 				]
+				
 			},
 			{
 				"item_set": "airborne_armaments",
@@ -8093,6 +8097,7 @@
 					"The Market Gardener",
 					"Jumper's Jeepcap"
 				]
+				
 			},
 			{
 				"item_set": "alien_isolation_merc_set",
@@ -8100,7 +8105,8 @@
 				"items": [
 					"The MK 50",
 					"The Nostromo Napalmer"
-				],
+				]
+				,
 				"attributes": [
 					{
 						"name": "SET BONUS: alien isolation merc bonus pos",
@@ -8113,6 +8119,7 @@
 						"value": 1
 					}
 				]
+				
 			},
 			{
 				"item_set": "bak_sixties_sidekick",
@@ -8122,6 +8129,7 @@
 					"The Bat Backup",
 					"Crook Combatant"
 				]
+				
 			},
 			{
 				"item_set": "black_market",
@@ -8132,6 +8140,7 @@
 					"The Eviction Notice",
 					"Capone's Capper"
 				]
+				
 			},
 			{
 				"item_set": "bonk_fan",
@@ -8142,6 +8151,7 @@
 					"The Atomizer",
 					"Bonk Boy"
 				]
+				
 			},
 			{
 				"item_set": "demo_halloween_2011",
@@ -8151,6 +8161,7 @@
 					"Scottish Snarl",
 					"Pickled Paws"
 				]
+				
 			},
 			{
 				"item_set": "desert_demo",
@@ -8161,6 +8172,7 @@
 					"Ali Baba's Wee Booties",
 					"Sultan's Ceremonial"
 				]
+				
 			},
 			{
 				"item_set": "desert_sniper",
@@ -8170,6 +8182,7 @@
 					"The Shahanshah",
 					"Desert Marauder"
 				]
+				
 			},
 			{
 				"item_set": "drg_brainiac",
@@ -8180,6 +8193,7 @@
 					"The Brainiac Hairpiece",
 					"The Brainiac Goggles"
 				]
+				
 			},
 			{
 				"item_set": "drg_moonman",
@@ -8191,6 +8205,7 @@
 					"The Moonman Backpack",
 					"The Bubble Pipe"
 				]
+				
 			},
 			{
 				"item_set": "drg_victory",
@@ -8201,6 +8216,7 @@
 					"Lord Cockswain's Pith Helmet",
 					"Lord Cockswain's Novelty Mutton Chops and Pipe"
 				]
+				
 			},
 			{
 				"item_set": "engineer_halloween_2011",
@@ -8209,7 +8225,8 @@
 					"Buzz Killer",
 					"Frontier Flyboy",
 					"Legend of Bugfoot"
-				],
+				]
+				,
 				"attributes": [
 					{
 						"name": "SET BONUS: special dsp",
@@ -8217,6 +8234,7 @@
 						"value": 134
 					}
 				]
+				
 			},
 			{
 				"item_set": "experts_ordnance",
@@ -8227,6 +8245,7 @@
 					"The Loch-n-Load",
 					"Scotch Bonnet"
 				]
+				
 			},
 			{
 				"item_set": "gangland_spy",
@@ -8237,6 +8256,7 @@
 					"Cosa Nostra Cap",
 					"The Made Man"
 				]
+				
 			},
 			{
 				"item_set": "general_suit",
@@ -8247,6 +8267,7 @@
 					"Armored Authority",
 					"Fancy Dress Uniform"
 				]
+				
 			},
 			{
 				"item_set": "heavy_fairy",
@@ -8256,6 +8277,7 @@
 					"The Grand Duchess Fairy Wings",
 					"The Grand Duchess Tiara"
 				]
+				
 			},
 			{
 				"item_set": "heavy_halloween_2011",
@@ -8265,6 +8287,7 @@
 					"Soviet Stitch-Up",
 					"Steel-Toed Stompers"
 				]
+				
 			},
 			{
 				"item_set": "hibernating_bear",
@@ -8276,6 +8299,7 @@
 					"Warrior's Spirit",
 					"Big Chief"
 				]
+				
 			},
 			{
 				"item_set": "hidden_applearrow_set",
@@ -8283,14 +8307,16 @@
 				"items": [
 					"The Huntsman",
 					"The Fruit Shoot"
-				],
+				]
+				,
 				"attributes": [
 					{
 						"name": "SET BONUS: chance of hunger decrease",
 						"class": "chance_of_hunger_decrease",
-						"value": 1.1299999952316284
+						"value": 1.12999999523162842
 					}
 				]
+				
 			},
 			{
 				"item_set": "hidden_detective_set",
@@ -8298,14 +8324,16 @@
 				"items": [
 					"Private Eye",
 					"The Nine-Pipe Problem"
-				],
+				]
+				,
 				"attributes": [
 					{
 						"name": "SET BONUS: mystery solving time decrease",
 						"class": "mystery_solving_time_decrease",
-						"value": 1.8799999952316284
+						"value": 1.87999999523162842
 					}
 				]
+				
 			},
 			{
 				"item_set": "hw2013_demo_squidpirate",
@@ -8314,6 +8342,7 @@
 					"The Squid's Lid",
 					"Cap'n Calamari"
 				]
+				
 			},
 			{
 				"item_set": "hw2013_demo_vampire",
@@ -8322,6 +8351,7 @@
 					"The Transylvania Top",
 					"The Lordly Lapels"
 				]
+				
 			},
 			{
 				"item_set": "hw2013_medic_space_surgeon",
@@ -8330,6 +8360,7 @@
 					"The Lo-Grav Loafers",
 					"The Surgeon's Space Suit"
 				]
+				
 			},
 			{
 				"item_set": "hw2013_medic_sun_king",
@@ -8338,6 +8369,7 @@
 					"Teutonkahmun",
 					"Ramses' Regalia"
 				]
+				
 			},
 			{
 				"item_set": "hw2013_pyro_lake_monster",
@@ -8346,6 +8378,7 @@
 					"The Abhorrent Appendages",
 					"The Vicious Visage"
 				]
+				
 			},
 			{
 				"item_set": "hw2013_pyro_malice",
@@ -8354,6 +8387,7 @@
 					"The Crispy Golden Locks",
 					"The Scorched Skirt"
 				]
+				
 			},
 			{
 				"item_set": "hw2013_pyro_pyrosaur",
@@ -8363,6 +8397,7 @@
 					"The Cauterizer's Caudal Appendage",
 					"The Monster's Stompers"
 				]
+				
 			},
 			{
 				"item_set": "hw2013_scout_dog",
@@ -8371,6 +8406,7 @@
 					"The Terrier Trousers",
 					"The Hound's Hood"
 				]
+				
 			},
 			{
 				"item_set": "hw2013_soldier_rocket_ranger",
@@ -8380,6 +8416,7 @@
 					"The Jupiter Jumpers",
 					"The Space Bracers"
 				]
+				
 			},
 			{
 				"item_set": "hw2013_soldier_shaolin",
@@ -8389,6 +8426,7 @@
 					"The Faux Manchu",
 					"The Shaolin Sash"
 				]
+				
 			},
 			{
 				"item_set": "hw2013_spy_blood_banker_alt",
@@ -8398,6 +8436,7 @@
 					"The Bountiful Bow",
 					"Bozo's Brogues"
 				]
+				
 			},
 			{
 				"item_set": "medic_halloween_2011",
@@ -8407,6 +8446,7 @@
 					"Dr. Gogglestache",
 					"Emerald Jarate"
 				]
+				
 			},
 			{
 				"item_set": "medieval_medic",
@@ -8417,6 +8457,7 @@
 					"The Crusader's Crossbow",
 					"Berliner's Bucket Helm"
 				]
+				
 			},
 			{
 				"item_set": "monster_mash_up",
@@ -8426,6 +8467,7 @@
 					"Yeti_Legs",
 					"Yeti_Arms"
 				]
+				
 			},
 			{
 				"item_set": "polycount_pyro",
@@ -8435,7 +8477,8 @@
 					"The Degreaser",
 					"The Powerjack",
 					"The Attendant"
-				],
+				]
+				,
 				"attributes": [
 					{
 						"name": "SET BONUS: calling card on kill",
@@ -8443,6 +8486,7 @@
 						"value": 4
 					}
 				]
+				
 			},
 			{
 				"item_set": "polycount_scout",
@@ -8453,7 +8497,8 @@
 					"Mad Milk",
 					"The Holy Mackerel",
 					"The Milkman"
-				],
+				]
+				,
 				"attributes": [
 					{
 						"name": "SET BONUS: calling card on kill",
@@ -8461,6 +8506,7 @@
 						"value": 1
 					}
 				]
+				
 			},
 			{
 				"item_set": "polycount_sniper",
@@ -8471,7 +8517,8 @@
 					"Darwin's Danger Shield",
 					"The Bushwacka",
 					"Ol' Snaggletooth"
-				],
+				]
+				,
 				"attributes": [
 					{
 						"name": "SET BONUS: calling card on kill",
@@ -8479,6 +8526,7 @@
 						"value": 2
 					}
 				]
+				
 			},
 			{
 				"item_set": "polycount_soldier",
@@ -8488,7 +8536,8 @@
 					"The Black Box",
 					"The Battalion's Backup",
 					"The Grenadier's Softcap"
-				],
+				]
+				,
 				"attributes": [
 					{
 						"name": "SET BONUS: calling card on kill",
@@ -8496,6 +8545,7 @@
 						"value": 3
 					}
 				]
+				
 			},
 			{
 				"item_set": "polycount_spy",
@@ -8505,7 +8555,8 @@
 					"L'Etranger",
 					"Your Eternal Reward",
 					"The Familiar Fez"
-				],
+				]
+				,
 				"attributes": [
 					{
 						"name": "SET BONUS: custom taunt particle attr",
@@ -8513,6 +8564,7 @@
 						"value": 1
 					}
 				]
+				
 			},
 			{
 				"item_set": "pyro_halloween_2011",
@@ -8522,6 +8574,7 @@
 					"Fallen Angel",
 					"Tail From the Crypt"
 				]
+				
 			},
 			{
 				"item_set": "rapid_repair",
@@ -8531,6 +8584,7 @@
 					"The Overdose",
 					"The Solemn Vow"
 				]
+				
 			},
 			{
 				"item_set": "scout_halloween_2011",
@@ -8540,6 +8594,7 @@
 					"B-ankh!",
 					"Futankhamun"
 				]
+				
 			},
 			{
 				"item_set": "scout_public_enemy",
@@ -8550,6 +8605,7 @@
 					"Dillinger's Duffel",
 					"The Fed-Fightin' Fedora"
 				]
+				
 			},
 			{
 				"item_set": "sf14_demo_skeleton",
@@ -8558,6 +8614,7 @@
 					"Forgotten King's Restless Head",
 					"Forgotten King's Pauldrons"
 				]
+				
 			},
 			{
 				"item_set": "sf14_heavy_minotaur",
@@ -8567,6 +8624,7 @@
 					"Bull Locks",
 					"Bone-Cut Belt"
 				]
+				
 			},
 			{
 				"item_set": "sf14_medic_dog",
@@ -8576,6 +8634,7 @@
 					"Herzensbrecher",
 					"Kriegsmaschine-9000"
 				]
+				
 			},
 			{
 				"item_set": "sf14_medic_templar",
@@ -8584,6 +8643,7 @@
 					"Templar's Spirit",
 					"Wings of Purity"
 				]
+				
 			},
 			{
 				"item_set": "sf14_medic_vampire",
@@ -8592,6 +8652,7 @@
 					"Transylvanian Toupe",
 					"Vampiric Vesture"
 				]
+				
 			},
 			{
 				"item_set": "sf14_pyro_robot",
@@ -8600,6 +8661,7 @@
 					"Moccasin Machinery",
 					"Arsonist Apparatus"
 				]
+				
 			},
 			{
 				"item_set": "sf14_scout_chicken",
@@ -8609,6 +8671,7 @@
 					"Talon Trotters",
 					"Fowl Fists"
 				]
+				
 			},
 			{
 				"item_set": "sf14_scout_hunter",
@@ -8618,6 +8681,7 @@
 					"Claws And Infect",
 					"Crazy Legs"
 				]
+				
 			},
 			{
 				"item_set": "sf14_sniper_kangaroo",
@@ -8627,6 +8691,7 @@
 					"Kanga Kickers",
 					"Roo Rippers"
 				]
+				
 			},
 			{
 				"item_set": "sf14_sniper_lizard",
@@ -8635,6 +8700,7 @@
 					"Skinless Slashers",
 					"Conspiratorial Cut"
 				]
+				
 			},
 			{
 				"item_set": "sf14_soldier_supernatural_hunter",
@@ -8644,6 +8710,7 @@
 					"Supernatural Stalker",
 					"Ghoul Gibbin' Gear"
 				]
+				
 			},
 			{
 				"item_set": "short2014_demo_drinking",
@@ -8653,6 +8720,7 @@
 					"Seeing Double",
 					"Six Pack Abs"
 				]
+				
 			},
 			{
 				"item_set": "short2014_engineer_pack1",
@@ -8661,6 +8729,7 @@
 					"The Tools of the Trade",
 					"The Joe-on-the-Go"
 				]
+				
 			},
 			{
 				"item_set": "short2014_engineer_pack2",
@@ -8670,6 +8739,7 @@
 					"The Egghead's Overalls",
 					"The Lonesome Loafers"
 				]
+				
 			},
 			{
 				"item_set": "short2014_pyro_pack1",
@@ -8678,6 +8748,7 @@
 					"The Combustible Kabuto",
 					"The Sengoku Scorcher"
 				]
+				
 			},
 			{
 				"item_set": "short2014_pyro_pack2",
@@ -8687,6 +8758,7 @@
 					"The Smoking Skid Lid",
 					"The Lunatic's Leathers"
 				]
+				
 			},
 			{
 				"item_set": "short2014_pyro_pack3",
@@ -8695,6 +8767,7 @@
 					"Employee of the Mmmph",
 					"The Frymaster"
 				]
+				
 			},
 			{
 				"item_set": "short2014_scout_fancy",
@@ -8704,6 +8777,7 @@
 					"The Paisley Pro",
 					"The Argyle Ace"
 				]
+				
 			},
 			{
 				"item_set": "short2014_scout_pack",
@@ -8713,6 +8787,7 @@
 					"The Southie Shinobi",
 					"The Red Socks"
 				]
+				
 			},
 			{
 				"item_set": "short2014_sniper_pack",
@@ -8721,6 +8796,7 @@
 					"The Scoper's Smoke",
 					"The Triggerman's Tacticals"
 				]
+				
 			},
 			{
 				"item_set": "short2014_soldier_pack",
@@ -8730,6 +8806,7 @@
 					"The Classified Coif",
 					"The Man in Slacks"
 				]
+				
 			},
 			{
 				"item_set": "short2014_spy_pack",
@@ -8738,6 +8815,7 @@
 					"The Aviator Assassin",
 					"The Sky Captain"
 				]
+				
 			},
 			{
 				"item_set": "sniper_halloween_2011",
@@ -8747,6 +8825,7 @@
 					"Silver Bullets",
 					"Garlic Flank Stake"
 				]
+				
 			},
 			{
 				"item_set": "sniper_urban_professional",
@@ -8756,6 +8835,7 @@
 					"The Cleaner's Carbine",
 					"Liquidator's Lid"
 				]
+				
 			},
 			{
 				"item_set": "soldier_dumpster_diver",
@@ -8765,6 +8845,7 @@
 					"The Helmet Without a Home",
 					"The Captain's Cocktails"
 				]
+				
 			},
 			{
 				"item_set": "soldier_halloween_2011",
@@ -8774,6 +8855,7 @@
 					"Steel Pipes",
 					"Shoestring Budget"
 				]
+				
 			},
 			{
 				"item_set": "spy_halloween_2011",
@@ -8783,6 +8865,7 @@
 					"Griffin's Gog",
 					"Intangible Ascot"
 				]
+				
 			},
 			{
 				"item_set": "swashbucklers_swag",
@@ -8793,6 +8876,7 @@
 					"A Whiff of the Old Brimstone",
 					"The Bootlegger"
 				]
+				
 			},
 			{
 				"item_set": "winter2011_scout_elf",
@@ -8802,8 +8886,10 @@
 					"The Bootie Time",
 					"The Big Elfin Deal"
 				]
+				
 			}
-		],
+		]
+		,
 		"attribute_controlled_attached_particles": [
 			{
 				"system": "burningplayer_red",
@@ -13224,7 +13310,8 @@
 				"attach_to_rootbone": false,
 				"name": "Attrib_Particle22008"
 			}
-		],
+		]
+		,
 		"item_levels": [
 			{
 				"name": "KillEaterRank",
@@ -13335,6 +13422,7 @@
 						"name": "Do Próprio Hale"
 					}
 				]
+				
 			},
 			{
 				"name": "SpiritOfGivingRank",
@@ -13440,6 +13528,7 @@
 						"name": "do Próprio Saxton"
 					}
 				]
+				
 			},
 			{
 				"name": "KillEater_HolidayPunchRank",
@@ -13550,6 +13639,7 @@
 						"name": "O Melhor da Mann Co."
 					}
 				]
+				
 			},
 			{
 				"name": "KillEater_ManTreadsRank",
@@ -13660,6 +13750,7 @@
 						"name": "À Medida do Hale"
 					}
 				]
+				
 			},
 			{
 				"name": "KillEater_SapperRank",
@@ -13770,6 +13861,7 @@
 						"name": "O Melhor da Mann Co."
 					}
 				]
+				
 			},
 			{
 				"name": "KillEater_RobotsKilledRank",
@@ -13880,6 +13972,7 @@
 						"name": "KillEater_RobotsKilledRank20"
 					}
 				]
+				
 			},
 			{
 				"name": "KillEater_TimeCloakedRank",
@@ -13990,6 +14083,7 @@
 						"name": "O Melhor da Mann Co."
 					}
 				]
+				
 			},
 			{
 				"name": "KillEater_HealthGivenRank",
@@ -14100,6 +14194,7 @@
 						"name": "O Melhor da Mann Co."
 					}
 				]
+				
 			},
 			{
 				"name": "KillEater_PointsScored",
@@ -14210,6 +14305,7 @@
 						"name": "Da Coleção de Alta Costura Mannceaux"
 					}
 				]
+				
 			},
 			{
 				"name": "Journal_DuckBadge",
@@ -14320,6 +14416,7 @@
 						"name": " (do Próprio Quacston Hale)"
 					}
 				]
+				
 			},
 			{
 				"name": "KillEater_OperationContractRank",
@@ -14345,6 +14442,7 @@
 						"name": " de Austrálio "
 					}
 				]
+				
 			},
 			{
 				"name": "KillEater_HalloweenSoulsRank",
@@ -14455,6 +14553,7 @@
 						"name": "do próprio Merasmus"
 					}
 				]
+				
 			},
 			{
 				"name": "KillEater_ContractPointsEarnedRank",
@@ -14480,6 +14579,7 @@
 						"name": " de Austrálio "
 					}
 				]
+				
 			},
 			{
 				"name": "KillEater_BackstabsAbsorbed",
@@ -14590,8 +14690,10 @@
 						"name": "Do Próprio Hale"
 					}
 				]
+				
 			}
-		],
+		]
+		,
 		"kill_eater_score_types": [
 			{
 				"type": 0,
@@ -15063,7 +15165,8 @@
 				"type_name": "Pontos de Contrato contribuídos para amigos",
 				"level_data": "KillEaterRank"
 			}
-		],
+		]
+		,
 		"string_lookups": [
 			{
 				"table_name": "SPELL: set item tint RGB",
@@ -15089,6 +15192,7 @@
 						"string": "#TF_HalloweenSpell_Paint_5_Attr"
 					}
 				]
+				
 			},
 			{
 				"table_name": "SPELL: set Halloween footstep type",
@@ -15122,7 +15226,9 @@
 						"string": "#TF_HalloweenSpell_Footprints_2_Attr"
 					}
 				]
+				
 			}
 		]
+		
 	}
 }
