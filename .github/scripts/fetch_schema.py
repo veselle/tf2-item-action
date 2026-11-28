@@ -2,7 +2,7 @@
 """Download TF2 schema files (all languages) into an output dir as JSON.
 
 GetSchemaItems is paginated (~1000 items per page); pages are followed via the
-`next` value and merged. Everything is saved as native JSON, unmodified.
+`next` value and merged. Everything is saved as JSON, re-indented with 2 spaces.
 items_game.vdf is also written (it must be converted to JSON by the caller).
 Usage: fetch_schema.py <out_dir>   (STEAM_API_KEY read from the environment)
 """
@@ -81,6 +81,11 @@ def fetch_items(language=None):
     return merge_pages(pages)
 
 
+def write_json(path, text):
+    """Re-serialise the JSON text compactly-indented (the API pads it with lots of whitespace)."""
+    write(path, json.dumps(json.loads(text), indent=2, ensure_ascii=False) + "\n")
+
+
 def write(path, text):
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="") as f:
@@ -92,11 +97,11 @@ def main(out):
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     log.info("fetching schema into %s", out)
     items = fetch_items()
-    write(f"{out}/item_schema.json", items)
-    write(f"{out}/schema_overview.json", query("GetSchemaOverview"))
+    write_json(f"{out}/item_schema.json", items)
+    write_json(f"{out}/schema_overview.json", query("GetSchemaOverview"))
     for lang in LANGUAGES:
-        write(f"{out}/localized/item_schema_{lang}.json", fetch_items(lang))
-        write(f"{out}/localized/schema_overview_{lang}.json", query("GetSchemaOverview", lang))
+        write_json(f"{out}/localized/item_schema_{lang}.json", fetch_items(lang))
+        write_json(f"{out}/localized/schema_overview_{lang}.json", query("GetSchemaOverview", lang))
         log.info("done %s", lang)
 
     url = json.loads(items)["result"].get("items_game_url")
