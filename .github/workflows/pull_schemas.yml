@@ -1,0 +1,56 @@
+name: Pull Schemas
+
+permissions:
+  contents: write
+  pull-requests: write
+
+on:
+  schedule:
+    - cron: '25 16 * * *' # Runs every day at 16:00 UTC / 5 PM CET
+  workflow_dispatch:
+    
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download schema
+        env:
+          STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
+        run: python3 .github/scripts/fetch_schema.py files
+
+      - name: Convert items_game to JSON
+        run: |
+          if [ -f files/items_game.vdf ]; then
+            pip install vdf2json
+            vdf2json files/items_game.vdf files/items_game.json -p
+          fi
+
+      - name: Detect changes
+        id: compare
+        run: |
+          git add files
+          if git diff --cached --quiet; then
+            echo "files_same=true" >> $GITHUB_OUTPUT
+          else
+            echo "files_same=false" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Commit files
+        if: steps.compare.outputs.files_same == 'false'
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git commit -m "Update the schema"
+
+      - name: Push changes
+        if: steps.compare.outputs.files_same == 'false'
+        uses: ad-m/github-push-action@master
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          branch: ${{ github.ref }} 
