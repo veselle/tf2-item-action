@@ -93,19 +93,31 @@ def write(path, text):
     log.info("wrote %s (%d bytes)", path, len(text.encode("utf-8")))
 
 
+def items_game_version(url):
+    """Extract the hash from .../items_game.<hash>.txt."""
+    name = urllib.parse.urlparse(url).path.rsplit("/", 1)[-1]
+    parts = name.split(".")
+    if len(parts) != 3 or parts[0] != "items_game" or not parts[1]:
+        raise ValueError(f"unexpected items_game_url format: {url}")
+    return parts[1]
+
+
 def main(out):
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     log.info("fetching schema into %s", out)
     items = fetch_items()
     write_json(f"{out}/item_schema.json", items)
-    write_json(f"{out}/schema_overview.json", query("GetSchemaOverview"))
+    overview = query("GetSchemaOverview")
+    write_json(f"{out}/schema_overview.json", overview)
     for lang in LANGUAGES:
         write_json(f"{out}/localized/item_schema_{lang}.json", fetch_items(lang))
         write_json(f"{out}/localized/schema_overview_{lang}.json", query("GetSchemaOverview", lang))
         log.info("done %s", lang)
 
-    url = json.loads(items)["result"].get("items_game_url")
+    url = json.loads(overview)["result"].get("items_game_url")
     if url:
+        version = items_game_version(url)
+        write(f"{out}/schema_version.txt", version + "\n")
         log.info("downloading items_game from %s", url)
         write(f"{out}/items_game.vdf", get(url))
     else:
