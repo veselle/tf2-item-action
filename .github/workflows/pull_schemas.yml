@@ -29,6 +29,7 @@ jobs:
           if [ -f files/items_game.vdf ]; then
             pip install vdf2json
             vdf2json files/items_game.vdf files/items_game.json -p
+            rm files/items_game.vdf
           fi
 
       - name: Detect changes
