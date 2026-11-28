@@ -7,6 +7,7 @@ items_game.vdf is also written (it must be converted to JSON by the caller).
 Usage: fetch_schema.py <out_dir>   (STEAM_API_KEY read from the environment)
 """
 import json
+import logging
 import os
 import sys
 import time
@@ -18,6 +19,8 @@ BASE = "https://api.steampowered.com/IEconItems_440/{}/v1"
 LANGUAGES = ["en", "da", "nl", "fi", "fr", "de", "hu", "it", "ja", "ko", "no",
              "pl", "pt", "pt_BR", "ro", "ru", "zh", "es", "sv", "zh2", "tr"]
 KEY = os.environ["STEAM_API_KEY"]
+
+log = logging.getLogger("fetch_schema")
 
 
 def get(url, params=None, retries=8):
@@ -31,7 +34,7 @@ def get(url, params=None, retries=8):
         except (urllib.error.URLError, TimeoutError) as e:
             if attempt == retries - 1:
                 raise
-            print(f"retry {attempt + 1} after error: {e}", file=sys.stderr)
+            log.warning("retry %d/%d for %s after error: %s", attempt + 1, retries, url.split("?")[0], e)
             time.sleep(min(2 ** attempt, 30))
 
 
@@ -67,6 +70,7 @@ def fetch_items(language=None):
     while True:
         page = query("GetSchemaItems", language, start)
         pages.append(page)
+        log.info("GetSchemaItems[%s] page %d downloaded (start=%s)", language or "default", len(pages), start)
         nxt = json.loads(page)["result"].get("next")
         if nxt is None:
             break
@@ -81,20 +85,27 @@ def write(path, text):
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write(text)
+    log.info("wrote %s (%d bytes)", path, len(text.encode("utf-8")))
 
 
 def main(out):
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    log.info("fetching schema into %s", out)
     items = fetch_items()
     write(f"{out}/item_schema.json", items)
     write(f"{out}/schema_overview.json", query("GetSchemaOverview"))
     for lang in LANGUAGES:
         write(f"{out}/localized/item_schema_{lang}.json", fetch_items(lang))
         write(f"{out}/localized/schema_overview_{lang}.json", query("GetSchemaOverview", lang))
-        print(f"done {lang}")
+        log.info("done %s", lang)
 
     url = json.loads(items)["result"].get("items_game_url")
     if url:
+        log.info("downloading items_game from %s", url)
         write(f"{out}/items_game.vdf", get(url))
+    else:
+        log.warning("no items_game_url in schema; skipping items_game")
+    log.info("finished")
 
 
 if __name__ == "__main__":
